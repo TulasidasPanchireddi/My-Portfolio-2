@@ -6,7 +6,6 @@ const navLinks = [
   { href: "#about", label: "About" },
   { href: "#projects", label: "Projects" },
   { href: "#experience", label: "Experience" },
-  { href: "#testimonials", label: "Testimonials" },
 ];
 
 export const Navbar = () => {
@@ -53,7 +52,7 @@ export const Navbar = () => {
             ))}
           </div>
 
-          <Button size="sm">Contact Me</Button>
+          <a href="#contact"><Button size="sm">Contact Me</Button></a>
         </div>
 
         {/* Mobile Menu Button */}

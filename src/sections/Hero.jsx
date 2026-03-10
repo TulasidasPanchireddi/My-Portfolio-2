@@ -79,9 +79,11 @@ export const Hero = () =>{
 
                     {/* CTAs */}
                     <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
+                        <a href="#contact">
                         <Button size="lg">
                             Contact Me <ArrowRight className="w-5 h-5"/> 
                             </Button> 
+                        </a>
                             <AnimatedBorderButton/>
                     </div>
 
@@ -113,7 +115,7 @@ export const Hero = () =>{
                                     <span className="text-sm font-medium">Available for work</span>
                                 </div>
                             </div>
-                            {/* stats Badge */}
+                           
                             <div className="absolute -top-4 -left-4 glass rounded-xl px-4 py-3 animate-float animation-delay-500">
                                 <div className="text-2xl font-bold text-primary">RoboWaves</div>
                                 <div className="text-xl text-muted-foreground">Intenship Exp.</div>
